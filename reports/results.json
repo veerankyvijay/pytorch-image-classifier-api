@@ -1,0 +1,20 @@
+{
+  "best_run": "high-lr",
+  "runs": {
+    "baseline": {
+      "val_acc": 0.8802,
+      "test_acc": 0.868,
+      "train_minutes": 2.77
+    },
+    "high-lr": {
+      "val_acc": 0.886,
+      "test_acc": 0.8763,
+      "train_minutes": 1.99
+    },
+    "no-dropout": {
+      "val_acc": 0.8778,
+      "test_acc": 0.8643,
+      "train_minutes": 2.31
+    }
+  }
+}

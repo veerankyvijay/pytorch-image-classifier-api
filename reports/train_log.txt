@@ -1,0 +1,57 @@
+2026/12/20 05:26:19 INFO mlflow.tracking.fluent: Experiment with name 'fashion-mnist-cnn' does not exist. Creating a new experiment.
+[baseline] epoch 1: train=0.7572 val=0.8408
+[baseline] epoch 2: train=0.8421 val=0.8670
+[baseline] epoch 3: train=0.8652 val=0.8802
+[torch.onnx] Obtain model graph for `SmallCNN([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `SmallCNN([...]` with `torch.export.export(..., strict=False)`... [OK]
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... [OK]
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... [OK]
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... [OK]
+[baseline] test_acc=0.8680 in 2.8 min
+[high-lr] epoch 1: train=0.7785 val=0.8520
+[high-lr] epoch 2: train=0.8571 val=0.8820
+[high-lr] epoch 3: train=0.8810 val=0.8860
+[torch.onnx] Obtain model graph for `SmallCNN([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `SmallCNN([...]` with `torch.export.export(..., strict=False)`... [OK]
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... [OK]
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... [OK]
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... [OK]
+[high-lr] test_acc=0.8763 in 2.0 min
+[no-dropout] epoch 1: train=0.7773 val=0.8332
+[no-dropout] epoch 2: train=0.8572 val=0.8732
+[no-dropout] epoch 3: train=0.8764 val=0.8778
+[torch.onnx] Obtain model graph for `SmallCNN([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `SmallCNN([...]` with `torch.export.export(..., strict=False)`... [OK]
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... [OK]
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... [OK]
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... [OK]
+[no-dropout] test_acc=0.8643 in 2.3 min
+{
+  "best_run": "high-lr",
+  "runs": {
+    "baseline": {
+      "val_acc": 0.8802,
+      "test_acc": 0.868,
+      "train_minutes": 2.77
+    },
+    "high-lr": {
+      "val_acc": 0.886,
+      "test_acc": 0.8763,
+      "train_minutes": 1.99
+    },
+    "no-dropout": {
+      "val_acc": 0.8778,
+      "test_acc": 0.8643,
+      "train_minutes": 2.31
+    }
+  }
+}
