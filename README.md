@@ -1,5 +1,7 @@
 # pytorch-image-classifier-api
 
+[![CI](https://github.com/veerankyvijay/pytorch-image-classifier-api/actions/workflows/ci.yml/badge.svg)](https://github.com/veerankyvijay/pytorch-image-classifier-api/actions/workflows/ci.yml)
+
 A small PyTorch CNN (convolutional neural network) that classifies clothing images from the
 [FashionMNIST](https://github.com/zalandoresearch/fashion-mnist) dataset, exported to ONNX and
 served as a web API with FastAPI. Experiments are tracked with MLflow, tested with pytest,
